@@ -4,7 +4,7 @@ Meeting Notes:
 
 Feb. 8, 2024:
 * Remove / deprecate file views?
-    * Mind map: 
+    * Mind map: [FileViews-2024-02-08.pdf](https://github.com/mpiwg-io/io-issues/files/14215275/FileViews-2024-02-08.pdf)
 * Notes:
     * General consensus that problem of independent non-contiguous I/O operations should be solved
         * Not clear the best way to handle that
