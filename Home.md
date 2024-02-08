@@ -4,10 +4,14 @@ Meeting Notes:
 
 Feb. 8, 2024:
 * Remove / deprecate file views?
-    * 1
-    * 2
+    * Mind map: 
 * Notes:
->  
+    * General consensus that problem of independent non-contiguous I/O operations should be solved
+        * Not clear the best way to handle that
+        * Going to be difficult to overcome inertia of current standard's APIs
+    * Action items:
+        * @qkoziol will prepare document with both the "viewless" APIs and the "local view" APIs
+        * @qkoziol will show examples using the current APIs compared to the new APIs
 
 Jan. 25, 2024:
 * Kickoff & Introductions
